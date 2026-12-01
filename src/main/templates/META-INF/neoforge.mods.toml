@@ -41,12 +41,12 @@ displayName="${mod_name}" #mandatory
 # A text field displayed in the mod UI
 #credits="" #optional
 
-# The authors of the mod, displayed in the mod UI (optional)
-#authors=""
+#The authors of the mod, displayed in the mod UI (optional)
+authors="Vo1d_in_R3d"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+A Map and Minimap Mod made by Vo1d_in_R3d. Because i really don't like Xaero's Map.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
